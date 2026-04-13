@@ -71,6 +71,7 @@ public class MainController {
             Storage.write(generateLine());
         } else {
             System.err.println("Hiba! 5 számot kell megjelölni!");
+            App.setRoot("dialogScene");
         }
     }
 }
